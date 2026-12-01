@@ -1,0 +1,8 @@
+{
+  "venvPath": ".",
+  "venv": ".venv-nix",
+  "pythonVersion": "3.11",
+  "extraPaths": [
+    "backend"
+  ]
+}

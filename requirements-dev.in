@@ -1,0 +1,2 @@
+# Editor/debugger support; runtime and dev dependencies come from pyproject.toml.
+debugpy>=1.8
